@@ -8,6 +8,7 @@ Presentaties en handleidingen, gehost via GitHub Pages.
 | Een gereedschapskist voor je agent | [`agent-plugins/`](agent-plugins/) | Agent plugins en marketplaces, uitgelegd met een werkplaats als beeld (plugin = gereedschapskist voor één domein, marketplace = het rek): 9 slides eerste kennismaking (±10 min) en een naslag. Nederlands en Engels |
 | Het schip van Theseus | [`ship-of-theseus/`](ship-of-theseus/) | De plugin ship-of-theseus, die documentatie waar houdt terwijl de code verandert (Living Docs, Doc Drift, `distill`, `check`, Stop-hook): 10 slides (±10 min) en een naslag. Nog niet beproefd in een echt project; het voorbeeld is verzonnen. Nederlands en Engels |
 | Git voor iedereen | [`git-for-everyone/`](git-for-everyone/) | Git als tijdmachine voor je bestanden, ook zonder code (commit, geschiedenis, branch, pull request, remote), met Claude Code die de commando’s uitvoert. 10 slides (±10 min) waarvan vier interactief met een gesimuleerde repo, en een naslag met spiekbrief. Voorbeeld naar keuze (infra of beleidsdocument) en platform naar keuze (Azure DevOps of GitHub). Nederlands en Engels |
+| Waar draait welke migratie? | [`migration-relay/`](migration-relay/) | Eén model, drie migratieprojecten (Development, Test, Production), uitgelegd als drie logboeken: welke databasemigratie je zelf schrijft, welke CI afleidt, welke een mens bevestigt, en welke vijf poorten dat afdwingen. 10 slides (±10 min) waarvan drie interactief (een wijziging volgen, een pipeline-simulator met foutinjectie, een quiz), en een naslag met reviewchecklist. Voorbeeld naar keuze (schemawijziging of datawijziging). Nog niet beproefd in een bepaald project; de voorbeelden zijn verzonnen. Daarnaast een downloadbaar afsprakendocument (`migration-relay.nl.md` / `.en.md`, ook als instructie voor een AI-agent te gebruiken), met een knop op de afsluiting en in de naslag; werk het bij als de inhoud van het deck verandert. Nederlands en Engels |
 
 ## Lokaal bekijken
 
@@ -37,7 +38,7 @@ Alle opties staan in het **☰-menu** rechtsboven (of druk op **?**), en ook op 
 | **B** of **.** | zwart scherm |
 | **F** | volledig scherm |
 | **L** | taal wisselen (NL / EN) |
-| **S** | voorbeeld wisselen, in een deck met scenario’s (`agent-plugins/` en `ship-of-theseus/`: slide 6; `git-for-everyone/`: slides 4 t/m 7 en 9) |
+| **S** | voorbeeld wisselen, in een deck met scenario’s (`agent-plugins/` en `ship-of-theseus/`: slide 6; `git-for-everyone/`: slides 4 t/m 7 en 9; `migration-relay/`: slide 5 en de naslag) |
 | **G** | platform wisselen (Azure DevOps / GitHub), in een deck met platformen (`git-for-everyone/`) |
 | Esc | menu / kaart / overzicht / zwart scherm sluiten |
 
@@ -93,3 +94,5 @@ De inhoud van `agent-plugins/` is op 26 oktober 2026 gecontroleerd tegen de docu
 [plugins](https://code.claude.com/docs/en/plugins), [plugins in de Claude-app en Cowork](https://claude.com/docs/plugins/overview),
 [beheer voor organisaties](https://claude.com/docs/plugins/admin), [een marketplace hosten](https://code.claude.com/docs/en/plugins/host-marketplace) en [managed settings](https://code.claude.com/docs/en/plugins/org).
 De voorbeelden op slide 6 en in de naslag (plugins `vergaderingen` en `incidenten`, marketplace `ons-rek`) zijn verzonnen.
+
+De inhoud van `migration-relay/` is op 7 december 2026 gecontroleerd tegen de documentatie van [EF Core over migraties](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/) (de commando’s `has-pending-model-changes` en `migrations script --idempotent` in de naslag) en leunt op Martin Fowlers artikelen over [evolutionary database design](https://martinfowler.com/articles/evodb.html), [branching patterns](https://martinfowler.com/articles/branching-patterns.html) en de [deployment pipeline](https://martinfowler.com/bliki/DeploymentPipeline.html). Het is een concept, geen product: de voorbeelden (tabel `orders`, migratie `add_order_channel`) zijn verzonnen.
