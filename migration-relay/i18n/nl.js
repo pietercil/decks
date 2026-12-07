@@ -133,6 +133,7 @@ I18N.nl = {
   'quiz.q.ref': 'Referentiedata toevoegen die de applicatie nodig heeft, zoals een nieuwe landcode', 'quiz.q.ref.why': 'Referentiedata is echte data die de applicatie nodig heeft: ze hoort in alle drie de projecten.',
   'quiz.q.dbg': 'Een eigen debug-gebruiker toevoegen om lokaal iets na te gaan', 'quiz.q.dbg.why': 'Dit is enkel voor jouw lokale uitproberen, dus alleen Development.',
 
+  'dl.file': 'migration-relay.nl.md', 'dl.label': 'Download de afspraken', 'dl.hint': 'Markdown, ook bruikbaar als instructie voor een AI-agent.',
   'closing.kicker': 'samengevat',
   'closing.h': 'Eén bron, drie logboeken, vijf poorten',
   'closing.s1': 'Schrijf de wijziging één keer', 'closing.s1.d': 'Het model en de Development-migratie zijn de bron.',

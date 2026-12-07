@@ -32,6 +32,11 @@
     </div>`;
 
   // Interactive slides share one frame: the live simulation and one closing remark.
+  // The download of the agreements (a plain markdown file next to the deck); on paper it is just the file name.
+  const dl = () => document.body.classList.contains('print')
+    ? `<p class="xs dim">${t('dl.label')}: <code>${t('dl.file')}</code></p>`
+    : `<a class="dl" href="${t('dl.file')}" download><span aria-hidden="true">↓</span> ${t('dl.label')} <code>${t('dl.file')}</code></a><span class="xs dim">${t('dl.hint')}</span>`;
+
   const simSlide = (kind, withSwitch) => (s) => `
     ${headRow(s, withSwitch)}
     <div class="fill" data-live="sim">${DECK.sim[kind]()}</div>
@@ -144,7 +149,8 @@
       <h2 style="font-size:70px;max-width:1000px">${t('closing.h')}</h2>
       <div class="trysteps" style="max-width:1000px">
         ${[1, 2, 3, 4].map((i) => `<div class="r" data-f="${i}"><span class="n">${i}</span><div class="stack" style="gap:2px"><b>${t('closing.s' + i)}</b><p class="xs dim">${t('closing.s' + i + '.d')}</p></div></div>`).join('')}
-      </div>` },
+      </div>
+      <div class="dlrow">${dl()}</div>` },
 
     // ===== Reference (not presented; the manual) =====
     { id: 'r-checklist', ch: 'ref', stage: 'core', render: (s) => `
@@ -174,7 +180,8 @@
       <div class="grid fill" style="grid-template-columns:repeat(3,1fr);gap:26px;align-content:start">
         ${[1, 2, 3].map((i) => `<div class="panel top"><span class="n">${i}</span><h3>${t('r-setup.s' + i)}</h3><p class="small dim">${t('r-setup.s' + i + '.d')}</p></div>`).join('')}
       </div>
-      <p class="xs faint">${t('r-setup.note')}</p>` },
+      <p class="xs faint">${t('r-setup.note')}</p>
+      <div class="dlrow">${dl()}</div>` },
 
     { id: 'r-tool', ch: 'ref', stage: 'core', render: (s) => `
       ${eyebrow(s)}<h2 style="font-size:40px">${t('r-tool.title')}</h2>

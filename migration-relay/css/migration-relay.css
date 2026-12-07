@@ -301,3 +301,9 @@ svg.bmap { width: 100%; height: auto; display: block; overflow: visible; }
 .flowsim .say { min-height: 0; padding: 12px 22px; } .flowsim .say b { font-size: 24px; } .flowsim .say .small { font-size: 19px; }
 .sbtn.stp { padding: 8px 10px; font-size: 17px; }
 .gatesim svg.bmap { max-height: 330px; }
+
+/* download of the agreements (markdown) */
+.dlrow { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 18px; }
+a.dl { display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; font-size: 20px; font-weight: 700; color: #222; background: var(--brand); border-radius: 4px; text-decoration: none; }
+a.dl code { font-size: 15px; font-weight: 600; opacity: .75; }
+a.dl:hover, a.dl:focus-visible { box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 40%, transparent); }

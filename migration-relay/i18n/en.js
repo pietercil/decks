@@ -133,6 +133,7 @@ I18N.en = {
   'quiz.q.ref': 'Add reference data the application needs, such as a new country code', 'quiz.q.ref.why': 'Reference data is real data that the application needs: it belongs in all three projects.',
   'quiz.q.dbg': 'Add your own debug user to check something locally', 'quiz.q.dbg.why': 'This is only for your own local experiments, so only Development.',
 
+  'dl.file': 'migration-relay.en.md', 'dl.label': 'Download the agreements', 'dl.hint': 'Markdown, also usable as instructions for an AI agent.',
   'closing.kicker': 'in short',
   'closing.h': 'One source, three logbooks, five gates',
   'closing.s1': 'Write the change once', 'closing.s1.d': 'The model and the Development migration are the source.',
