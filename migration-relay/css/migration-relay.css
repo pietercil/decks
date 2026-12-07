@@ -238,3 +238,66 @@
 .qrow.qhead b { font-size: 27px; }
 .qgrid { gap: 14px; }
 .qcell { min-height: 96px; font-size: 56px; }
+
+/* ---------- the branch map (js/map.js): slides 4, 5 and 8 ---------- */
+.mapwrap { min-width: 0; }
+svg.bmap { width: 100%; height: auto; display: block; overflow: visible; }
+.bmap { --stg: var(--brand); }
+.bmap .lane { fill: none; stroke-width: 5; stroke-linecap: round; transition: opacity .3s; }
+.bmap .lane.stg { stroke: var(--stg); } .bmap .lane.mst { stroke: var(--c-prod); }
+.bmap .lane.fx { stroke: var(--c-dev); } .bmap .lane.int { stroke: var(--c-test); }
+.bmap .lane.fy { stroke: var(--fg-dim); stroke-dasharray: 3 8; opacity: .6; }
+.bmap .lane.mig { stroke: var(--stg); }
+.bmap .lane.mig.prop { stroke-dasharray: 9 7; }
+.bmap .p2done .lane.mig.prop { stroke-dasharray: none; }
+.bmap .fut { opacity: .2; }
+.bmap .cm { fill: var(--bg); stroke-width: 4; }
+.bmap .cm.stg { stroke: var(--stg); } .bmap .cm.mst { stroke: var(--c-prod); } .bmap .cm.fx { stroke: var(--c-dev); }
+.bmap .cm.int { stroke: var(--c-test); } .bmap .cm.mig { stroke: var(--stg); } .bmap .cm.ghost { stroke: var(--fg-dim); }
+.bmap .cm.mg { fill: var(--panel); }
+.bmap .in { stroke: none; } .bmap .in.fx { fill: var(--c-dev); } .bmap .in.int { fill: var(--c-test); } .bmap .in.mig { fill: var(--stg); } .bmap .in.mst { fill: var(--c-prod); }
+.bmap .apply { fill: none; stroke-width: 3; stroke-dasharray: 3 7; stroke-linecap: round; }
+.bmap .apply.dev { stroke: var(--c-dev); } .bmap .apply.test { stroke: var(--c-test); } .bmap .apply.prod { stroke: var(--c-prod); }
+.bmap .cross { stroke: var(--bad); stroke-width: 4; stroke-linecap: round; fill: none; }
+.bmap .gone { fill: var(--bad); font-size: 16px; font-weight: 700; }
+.bmap text { font-family: inherit; paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; }
+.bmap .ll { font-size: 18px; font-weight: 700; fill: var(--fg); } .bmap .ll.small { font-size: 14px; font-weight: 600; fill: var(--fg-dim); }
+.bmap .ll.fx { fill: var(--c-dev); } .bmap .ll.int { fill: var(--c-test); } .bmap .ll.mst { fill: var(--c-prod); } .bmap .ll.fy { fill: var(--fg-dim); }
+.bmap .nodb { font-size: 14px; fill: var(--fg-dim); font-style: italic; }
+.bmap .tagl { font-size: 15px; font-weight: 700; fill: var(--c-prod); }
+.bmap .db path, .bmap .db ellipse { fill: var(--panel); stroke-width: 3; }
+.bmap .db.dev path, .bmap .db.dev ellipse { stroke: var(--c-dev); } .bmap .db.test path, .bmap .db.test ellipse { stroke: var(--c-test); } .bmap .db.prod path, .bmap .db.prod ellipse { stroke: var(--c-prod); }
+.bmap .db.dev.on path, .bmap .db.dev.on ellipse { fill: color-mix(in srgb, var(--c-dev) 30%, var(--panel)); }
+.bmap .db.test.on path, .bmap .db.test.on ellipse { fill: color-mix(in srgb, var(--c-test) 30%, var(--panel)); }
+.bmap .db.prod.on path, .bmap .db.prod.on ellipse { fill: color-mix(in srgb, var(--c-prod) 30%, var(--panel)); }
+.bmap .dbn { font-size: 15px; font-weight: 700; fill: var(--fg); }
+.bmap .dbl { font-size: 15px; font-weight: 600; font-family: ui-monospace, Consolas, monospace; fill: var(--fg); } .bmap .dbl .na, .bmap .dbl.prop { fill: var(--fg-dim); }
+.bmap .gate .bar { stroke: var(--fg-dim); stroke-width: 4; stroke-linecap: round; }
+.bmap .gate circle { fill: var(--panel); stroke: var(--fg-dim); stroke-width: 2.5; }
+.bmap .gate text { font-size: 14px; font-weight: 800; fill: var(--fg); stroke: none; text-anchor: middle; }
+.bmap .gate path, .bmap .gate g circle:nth-child(2) { fill: var(--fg); stroke: none; }
+.bmap .gate.dim { opacity: .3; }
+.bmap .gate.opt circle { stroke-dasharray: 3 3; } .bmap .gate.opt .bar { stroke-dasharray: 4 5; }
+.bmap .gate.pass .bar, .bmap .gate.pass circle { stroke: var(--ok); } .bmap .gate.pass circle { fill: color-mix(in srgb, var(--ok) 18%, var(--panel)); }
+.bmap .gate.fail .bar, .bmap .gate.fail circle { stroke: var(--bad); } .bmap .gate.fail circle { fill: var(--bad); } .bmap .gate.fail text { fill: #fff; }
+.bmap .gate.fail .bar { stroke-width: 7; } .bmap .gate.fail path, .bmap .gate.fail g circle:nth-child(2) { fill: #fff; }
+.bmap .gate.skip { opacity: .4; }
+.bmap .baton circle { fill: #222; } .bmap .baton .rim { fill: none; stroke: var(--brand); stroke-width: 4; }
+.bmap .baton.stuck .rim { stroke: var(--bad); }
+.bmap .bl { font-size: 15px; font-weight: 700; font-family: ui-monospace, Consolas, monospace; fill: var(--fg); }
+.maplegend { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; margin-top: 6px; }
+.flowsim .mapwrap { flex-shrink: 0; }
+.stp-row { grid-template-columns: repeat(5, 1fr) auto; align-items: stretch; }
+.stp-act { display: flex; gap: 8px; align-items: stretch; }
+.glegend { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.gl-i { display: inline-flex; align-items: center; gap: 8px; font-size: 17px; }
+.gl-i.hit { font-weight: 700; color: var(--bad); } .gl-i.opt { color: var(--fg-dim); font-style: italic; }
+.gl-n { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--fg-dim); font-style: normal; font-weight: 800; font-size: 13px; }
+.gl-n svg { fill: currentColor; }
+/* fit the map slides: the map gives way first */
+.flowsim { gap: 10px; }
+.flowsim .chg { flex-direction: row; align-items: baseline; gap: 12px; } .flowsim .chg b { font-size: 24px; }
+.flowsim svg.bmap { max-height: 395px; }
+.flowsim .say { min-height: 0; padding: 12px 22px; } .flowsim .say b { font-size: 24px; } .flowsim .say .small { font-size: 19px; }
+.sbtn.stp { padding: 8px 10px; font-size: 17px; }
+.gatesim svg.bmap { max-height: 330px; }

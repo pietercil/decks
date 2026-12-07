@@ -94,17 +94,8 @@
     { id: 'branches', ch: 'model', stage: 'planning', render: (s) => `
       ${head(s)}
       <p class="lead">${t('branches.lead')}</p>
-      <div class="lane fill">
-        ${['feature', 'integration', 'staging', 'master'].map((b, i) => `
-          ${i ? '<span class="arr" aria-hidden="true">→</span>' : ''}
-          <div class="node ${b}" data-f="${i + 1}">
-            <span class="when">${t('branches.' + b + '.who')}</span>
-            <code>${t('branches.' + b + '.code')}</code>
-            <b>${b === 'integration' ? term('integration-branch', t('branches.' + b + '.name')) : b === 'staging' ? term('staging', t('branches.' + b + '.name')) : t('branches.' + b + '.name')}</b>
-            <p class="xs dim">${t('branches.' + b + '.d')}</p>
-            <span class="envtag ${['dev', 'test', 'stg', 'prod'][i]}">${t('branches.' + b + '.env')}</span>
-          </div>`).join('')}
-      </div>
+      <div class="mapwrap">${DECK.map.render({ mode: 'static' })}</div>
+      <div class="maplegend"><span class="xs dim">${t('map.legend.hint')}</span>${term('staging', t('map.lane.stg'))}${term('integration-branch', t('map.lane.int'))}${term('pull-request', 'pull request')}${term('gate', t('term.gate.name'))}</div>
       <div class="callout" data-f="5"><p>${t('branches.punch')}</p></div>` },
 
     { id: 'flow', ch: 'model', stage: 'planning', cls: 'simslide', render: simSlide('flow', true) },
