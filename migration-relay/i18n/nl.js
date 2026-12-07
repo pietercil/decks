@@ -129,7 +129,7 @@ I18N.nl = {
   'quiz.q.col': 'Een kolom toevoegen aan de tabel orders', 'quiz.q.col.why': 'Een schemawijziging volgt het model naar elke omgeving: in alle drie de projecten.',
   'quiz.q.demo': 'Vijftig verzonnen klanten toevoegen voor een demo', 'quiz.q.demo.why': 'Testdata hoort enkel in Development en Test. In Production zou ze op echte data draaien.',
   'quiz.q.fix': 'Foutieve landcodes corrigeren in de echte klantgegevens', 'quiz.q.fix.why': 'Een echte datacorrectie hoort in alle projecten: zo blijven de omgevingen vergelijkbaar, en Production krijgt ze echt.',
-  'quiz.q.seq': 'De tellers van de Test-database terugzetten voor een herhaalbare testrun', 'quiz.q.seq.why': 'Dit is enkel nuttig voor de testomgeving. Een Development- of Production-migratie heeft hier niets aan.',
+  'quiz.q.seq': 'De id-tellers van de Test-database terugzetten, zodat elke testrun met dezelfde beginstand start', 'quiz.q.seq.why': 'Dit is enkel nuttig voor de testomgeving. Een Development- of Production-migratie heeft hier niets aan.',
   'quiz.q.ref': 'Referentiedata toevoegen die de applicatie nodig heeft, zoals een nieuwe landcode', 'quiz.q.ref.why': 'Referentiedata is echte data die de applicatie nodig heeft: ze hoort in alle drie de projecten.',
   'quiz.q.dbg': 'Een eigen debug-gebruiker toevoegen om lokaal iets na te gaan', 'quiz.q.dbg.why': 'Dit is enkel voor jouw lokale uitproberen, dus alleen Development.',
 

@@ -129,7 +129,7 @@ I18N.en = {
   'quiz.q.col': 'Add a column to the orders table', 'quiz.q.col.why': 'A schema change follows the model to every environment: in all three projects.',
   'quiz.q.demo': 'Add fifty made-up customers for a demo', 'quiz.q.demo.why': 'Test data belongs only in Development and Test. In Production it would run on real data.',
   'quiz.q.fix': 'Correct wrong country codes in the real customer data', 'quiz.q.fix.why': 'A real data correction belongs in all projects: that keeps the environments comparable, and Production really needs it.',
-  'quiz.q.seq': 'Reset the counters of the Test database for a repeatable test run', 'quiz.q.seq.why': 'This is only useful for the test environment. A Development or Production migration has no use for it.',
+  'quiz.q.seq': 'Reset the id counters of the Test database, so every test run starts from the same state', 'quiz.q.seq.why': 'This is only useful for the test environment. A Development or Production migration has no use for it.',
   'quiz.q.ref': 'Add reference data the application needs, such as a new country code', 'quiz.q.ref.why': 'Reference data is real data that the application needs: it belongs in all three projects.',
   'quiz.q.dbg': 'Add your own debug user to check something locally', 'quiz.q.dbg.why': 'This is only for your own local experiments, so only Development.',
 
